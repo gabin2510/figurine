@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Figurine World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🧸 Figurine World</h1>
+    <p>Découvre des figurines uniques</p>
+    <input type="text" id="search" placeholder="Rechercher..." onkeyup="search()">
+</header>
+
+<section class="filters">
+    <button onclick="filter('all')">Toutes</button>
+    <button onclick="filter('anime')">Anime</button>
+    <button onclick="filter('marvel')">Marvel</button>
+    <button onclick="filter('jeux')">Jeux vidéo</button>
+</section>
+
+<section id="gallery" class="gallery"></section>
+
+<div id="modal" class="modal" onclick="closeModal()">
+    <div class="modal-content" onclick="event.stopPropagation()">
+        <img id="modal-img">
+        <h2 id="modal-title"></h2>
+        <p id="modal-desc"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
